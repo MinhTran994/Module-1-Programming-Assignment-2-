@@ -1,7 +1,7 @@
 import java.util.Scanner;
 //MINH TRAN
 //Module 1 Programming Assignment (2)
-public class test {
+public class test2 {
     public static void main(String[] args) 
     {
         Scanner input = new Scanner(System.in);
